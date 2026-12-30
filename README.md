@@ -4,28 +4,29 @@
 
 Most machines stop when they break. HANNIBAL works out what a damaged robot can still do, helps it adapt, and decides whether to go on, turn back, stop or hand over.
 
-The site runs a physics simulation in your browser. Pick one of ten worlds, from the desert to the Moon, the seabed and orbit. Then break a leg, a wheel, a rotor, a wing surface or a thruster and watch what happens.
+| On the site | What you can do |
+|---|---|
+| **Test my robot** | Pick one of 11 machines, break a part, watch it with and without HANNIBAL side by side. Test all parts and save the report |
+| **Training centre** | Train a small network to find the broken part, live in your browser. It sits an exam on flights it has never seen. Save the model |
+| **Hardware & Integration** | Download the onboard program, check your own flight log, see what is tested and what is not |
+| **Mission control** | Ten worlds, from the desert to orbit |
+| **Research** | Methods and results, including the cases it loses |
 
-- Everything here is simulation. No real robot has been tested yet.
-- Test results, including the cases it loses, are on the Research page of the site.
-- The first visit downloads several megabytes. A computer with a graphics card gives the smoothest picture.
+## The onboard program
+`hannibal-edge` runs on a robot's own Linux computer, without this site and without internet. It reads a recording or live sensor lines and names a weak motor or thruster. It only listens: it cannot arm, steer or change anything. It gives the same verdict as the site in 1,000 of 1,000 simulated flights.
 
-This repository holds only the built website. The source code is in a private repository.
+## What is not proven
+- The robots are simulated. **No physical robot, and no Jetson board, has run HANNIBAL.**
+- On 103 public recordings of one real small drone the program was right in 95.3% of the questions, with a weak motor emulated in the log. No motor really failed. A simple physics rule did as well.
+- In 70 minutes of real healthy flight it blamed a motor 18 times. That is too many for a product.
+
+The label at the top says what you are seeing: LIVE SIMULATION, LIVE TRAINING, EVALUATION or REPLAY. The site has no server and no account, and sends nothing about you anywhere. A log you check stays on your computer. Use Chrome or Edge on a computer.
+
+The first visit downloads several megabytes. A computer with a graphics card gives the smoothest picture. This repository holds only the built website; the development repository is private.
+
+No licence has been chosen for HANNIBAL's own code yet. All rights reserved.
 
 Mohamed Othman Ayari, Computer Engineering, Qatar University.
 
-## What you can do
-
-| Page | What happens |
-|---|---|
-| **Test my robot** | Pick one of 11 machines, click a part, choose how it fails. Watch the same robot twice at the same moment: with HANNIBAL and without. "Test all parts" makes a table and a report you can save. |
-| **Training centre** | Train a small model to name the failed part. It learns from flights computed in your browser, then sits an exam on 96 new flights against the estimator already on board. Watch its mistakes, save it, let it fly as an adviser. |
-| **Mission control** | Whole missions in ten worlds. HANNIBAL goes on, turns back, stops or hands over. |
-| **Research** | All results, including the ones that went against us. |
-
-The label at the top says what you are seeing: LIVE SIMULATION, LIVE TRAINING, EVALUATION or REPLAY.
-
-The site has no server and no account, and sends nothing about you anywhere. A few settings stay in your own browser. Use Chrome or Edge on a computer.
-
 ## Third-party parts
-MuJoCo by Google DeepMind (Apache-2.0), three.js (MIT), and the fonts Barlow, Barlow Condensed, Cormorant Garamond and JetBrains Mono (SIL Open Font License 1.1). Licence texts are in `licenses/`.
+MuJoCo by Google DeepMind (Apache-2.0), three.js (MIT), and the fonts Barlow, Barlow Condensed, Cormorant Garamond and JetBrains Mono (SIL Open Font License 1.1). One example flight comes from NanoBench by Syed Izzat Ullah and José Baca (BSD 3-Clause). Licence texts are in `licenses/`.
