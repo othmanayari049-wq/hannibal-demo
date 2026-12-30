@@ -14,17 +14,18 @@ This repository holds only the built website. The source code is in a private re
 
 Mohamed Othman Ayari, Computer Engineering, Qatar University.
 
-## Train my robot
+## What you can do
 
-Choose **Train my robot** or [open the fleet lab](https://othmanayari049-wq.github.io/hannibal-demo/#train). Choose one of 11 vehicles and a component.
+| Page | What happens |
+|---|---|
+| **Test my robot** | Pick one of 11 machines, click a part, choose how it fails. Watch the same robot twice at the same moment: with HANNIBAL and without. "Test all parts" makes a table and a report you can save. |
+| **Training centre** | Train a small model to name the failed part. It learns from flights computed in your browser, then sits an exam on 96 new flights against the estimator already on board. Watch its mistakes, save it, let it fly as an adviser. |
+| **Mission control** | Whole missions in ten worlds. HANNIBAL goes on, turns back, stops or hands over. |
+| **Research** | All results, including the ones that went against us. |
 
-- **Run fault test** compares HANNIBAL with adaptation disabled in matched simulations. Switch between the two views.
-- **Test every part** shuts down one component at a time in separate trials.
-- **Train detector** learns to distinguish normal, half-output and shutdown conditions from simulated telemetry. It gives an advisory prediction for a selected component. Existing controllers handle recovery.
-- **Export model & trials** saves the results locally. Keep the lab open while it runs. The last completed study is saved when browser storage is available.
-- **Walking policy · PPO** opens the quadruped arena. New persistent walking jobs require the separate training server.
+The label at the top says what you are seeing: LIVE SIMULATION, LIVE TRAINING, EVALUATION or REPLAY.
 
-The reference studies test the first component at standard load for eight seconds per run. Each vehicle has 12 training pairs and six held-out pairs. Vehicle survival does not establish mission success or hardware safety.
+The site has no server and no account, and sends nothing about you anywhere. A few settings stay in your own browser. Use Chrome or Edge on a computer.
 
 ## Third-party parts
 MuJoCo by Google DeepMind (Apache-2.0), three.js (MIT), and the fonts Barlow, Barlow Condensed, Cormorant Garamond and JetBrains Mono (SIL Open Font License 1.1). Licence texts are in `licenses/`.
