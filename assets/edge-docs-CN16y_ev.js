@@ -6,9 +6,9 @@ Version 1.0.0, 30 December 2026. The model learned in simulation. **Nothing here
 | Computer | Status | Evidence | Open |
 |---|---|---|---|
 | Linux computer, x86-64 | Desktop runtime verified | All 34 program tests and the self-test, Python 3.13 | Windows and macOS not tested |
-| Other ARM64 Linux computer | Tested on an emulated processor | Self-test on Python 3.6.9, 3.10.12 and 3.12.3 under QEMU | No real board tested |
-| Jetson Orin Nano | Jetson compatibility unverified | Runs on the same Python and Ubuntu as JetPack 6 and 7.2, emulated. Uses the processor only, no CUDA | Speed, memory, heat and reliability on the board |
-| Original Jetson Nano | Jetson compatibility unverified | Runs on the same Python (3.6.9) as JetPack 4.6, emulated | Not tested on the board. Its software line has ended, so not a good base for a new product |
+| Other ARM64 Linux computer | Tested on ARM64 | All 34 tests and the self-test on a real ARM64 server, Python 3.6, 3.10 and 3.12 | No small board tested |
+| Jetson Orin Nano | Jetson compatibility unverified | Same Python versions pass on a real ARM64 server; its Ubuntu versions were emulated. Uses the processor only, no CUDA | Speed, memory, heat and reliability on the board |
+| Original Jetson Nano | Jetson compatibility unverified | Python 3.6 passes on a real ARM64 server; its Ubuntu version was emulated | Not tested on the board. Its software line has ended, so not a good base for a new product |
 | Microcontroller | Not available | The network exists in C and gives the same answers in 1,000 cases on x86 and emulated ARM64 | Signal processing is not ported, nothing has run on a microcontroller |
 
 ## Stages of validation
@@ -17,7 +17,7 @@ Version 1.0.0, 30 December 2026. The model learned in simulation. **Nothing here
 | 0. Software is correct | **passed** | 34 program tests, damaged files refused, same bytes on every build |  |
 | 1. Simulated recordings, separate program | **passed** | 1,000 unseen flights: the same verdict as the website in all of them, chances within 0.0000001 |  |
 | 2. Real recordings | **incomplete** | 103 real Crazyflie flights: 95.3% right, with a weak motor emulated in the log. A real PX4 log was refused, because its motor data was too slow | Recordings of real motor failures, and far fewer false alarms |
-| 3. On the real computer | **incomplete** | Emulated ARM64 only | A Jetson: speed, memory, heat, restart |
+| 3. On the real computer | **incomplete** | All tests on a real ARM64 server, none on a robot's computer | A Jetson: speed, memory, heat, restart |
 | 4. Hardware in the loop | **blocked** | None | Test bench with load cell, power supply and a qualified engineer |
 | 5. Supervised flight | **blocked** | None | Stages 2 to 4, a risk assessment, a closed test site and permits |
 
