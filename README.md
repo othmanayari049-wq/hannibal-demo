@@ -4,27 +4,27 @@
 
 Most machines stop when they break. HANNIBAL works out what a damaged robot can still do, helps it adapt, and decides whether to go on, turn back, stop or hand over.
 
-The site runs a physics simulation in your browser. Pick one of ten worlds, from the desert to the Moon, the seabed and orbit. Then break a leg, a wheel, a rotor, a wing surface or a thruster and watch what happens.
+| On the site | What you can do |
+|---|---|
+| **Test my robot** | Pick one of 11 machines, break a part, watch it with and without HANNIBAL side by side. Test all parts and save the report |
+| **Training centre** | Train a small network to find the broken part, live in your browser. It sits an exam on flights it has never seen. Save the model |
+| **Hardware & Integration** | Download the onboard program, check your own flight log, see what is tested and what is not |
+| **Mission control** | Ten worlds, from the desert to orbit |
+| **Research** | Methods and results, including the cases it loses |
 
-- Everything here is simulation. No real robot has been tested yet.
-- Test results, including the cases it loses, are on the Research page of the site.
-- The first visit downloads several megabytes. A computer with a graphics card gives the smoothest picture.
+## The onboard program
+`hannibal-edge` runs on a robot's own Linux computer, without this site and without internet. It reads a recording or live sensor lines and names a weak motor or thruster. It only listens: it cannot arm, steer or change anything. It gives the same verdict as the site in 1,000 of 1,000 simulated flights.
 
-This repository holds only the built website. The source code is in a private repository.
+## What is not proven
+- The robots are simulated. **No physical robot, and no Jetson board, has run HANNIBAL.**
+- On 103 public recordings of one real small drone the program was right in 95.3% of the questions, with a weak motor emulated in the log. No motor really failed. A simple physics rule did as well.
+- In 70 minutes of real healthy flight it blamed a motor 18 times. That is too many for a product.
+
+The first visit downloads several megabytes. A computer with a graphics card gives the smoothest picture. This repository holds only the built website; the development repository is private.
+
+No licence has been chosen for HANNIBAL's own code yet. All rights reserved.
 
 Mohamed Othman Ayari, Computer Engineering, Qatar University.
 
-## Train my robot
-
-Choose **Train my robot** or [open the fleet lab](https://othmanayari049-wq.github.io/hannibal-demo/#train). Choose one of 11 vehicles and a component.
-
-- **Run fault test** compares HANNIBAL with adaptation disabled in matched simulations. Switch between the two views.
-- **Test every part** shuts down one component at a time in separate trials.
-- **Train detector** learns to distinguish normal, half-output and shutdown conditions from simulated telemetry. It gives an advisory prediction for a selected component. Existing controllers handle recovery.
-- **Export model & trials** saves the results locally. Keep the lab open while it runs. The last completed study is saved when browser storage is available.
-- **Walking policy · PPO** opens the quadruped arena. New persistent walking jobs require the separate training server.
-
-The reference studies test the first component at standard load for eight seconds per run. Each vehicle has 12 training pairs and six held-out pairs. Vehicle survival does not establish mission success or hardware safety.
-
 ## Third-party parts
-MuJoCo by Google DeepMind (Apache-2.0), three.js (MIT), and the fonts Barlow, Barlow Condensed, Cormorant Garamond and JetBrains Mono (SIL Open Font License 1.1). Licence texts are in `licenses/`.
+MuJoCo by Google DeepMind (Apache-2.0), three.js (MIT), and the fonts Barlow, Barlow Condensed, Cormorant Garamond and JetBrains Mono (SIL Open Font License 1.1). One example flight comes from NanoBench by Syed Izzat Ullah and José Baca (BSD 3-Clause). Licence texts are in `licenses/`.
