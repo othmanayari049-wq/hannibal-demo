@@ -1,16 +1,16 @@
 {
  "source": "HANNIBAL (private)",
- "tree": "97e62cf16d480f5608ddda69811e7174683612fc",
+ "tree": "f7964839fd3b19b28eb51b24583a091db63afb24",
  "engine": "1.2.0",
  "onboard": "hannibal-edge-1.2.0.zip",
  "onboard_sha256": "64dbc15c684b89a2b95172938a42ff387656eee91e72abc360087c585e74faab",
  "files": {
-  "assets/GLTFLoader-B6LVIMZP.js": "f63f140d82583ec82999d4daf6a70c1f494fe473e0de90ef6490ba87654f0c34",
-  "assets/OBJLoader-Cx1BYYBY.js": "2b0745f51d57f33298cf9aedc6ff3b8d2c72344506a141ab9b4adde32bcbb1fb",
-  "assets/STLLoader-BlA2Uuye.js": "8bca053ec0bc5fec80aa097e2d3ccb65d8e6103c08d4797d71c5e0138454ef1a",
+  "assets/GLTFLoader-9Y_ErYL5.js": "c5b61cc740b37721a921994b00528e414f0ed8dee6c886c338e719c31f7fad7f",
+  "assets/OBJLoader-CstQmeDm.js": "0bb2778910b7b4d1540aae00d84acc980ef6e3c608c6e389e228d2d43fa216ac",
+  "assets/STLLoader-BCTG9dYT.js": "e29d84747afda6a2480cd9d3ef4d78526ba554bb371d7995ae566db62562b6eb",
   "assets/__vite-browser-external-BseQrgsd.js": "c1c1f98b45d04dc5b6720f689559fb57967d3cf68eb94b112bf0f2ee8a00bd1d",
   "assets/__vite-browser-external-CZOTfYZB.js": "a14cdbacd45249658a518c7dd5fee94e1f5becffc90cc70cfdacf2e095f67485",
-  "assets/arena-page-qhJB01NW.js": "627473e876c0b9f9c10408cfc9a259d98ef6acba255265bafef03465b971b28f",
+  "assets/arena-page-BXK5bEE4.js": "ce4bed9af3cee988da87b71de5665d70a1536cc9b7136d4d3b7074a768f3a6fd",
   "assets/barlow-condensed-latin-500-normal-DLARx6nb.woff2": "e8cdddcef568ba4cef55cdd77a45cf3591ff016e9f442b526ea59db961a9de1e",
   "assets/barlow-condensed-latin-600-normal-_W4WZ2RR.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
   "assets/barlow-latin-400-normal-szvvFNgt.woff2": "ecda3dececea6918d19387ac89daa048fad345cbbb42abdbc8a151a6bdcf5e3a",
@@ -21,14 +21,14 @@
   "assets/cormorant-garamond-latin-600-normal-BJ_2uknN.woff2": "207d09177a4125eecc8541ad74e1ee44667c61988a0fe83e08723e29b2bee79e",
   "assets/edge-docs-B5oTE2Qx.js": "bf107b7f94c30f7714f9bbb292a9a5cc2fd8ae5ca3fc7e1e8bc2eba1dfbd89db",
   "assets/edge-package-BXxTwrrc.js": "f1c95413d052df4bdeb9eaba4b927e4797320fae668261bc7f9d19521efa41aa",
+  "assets/index-B9gG9yqY.js": "6b9bd11ee6800f893c672921e90229779b9b972a5820230efea1181616774f74",
   "assets/index-BDskb2xW.css": "a46e60f972c1baf4060eb002523fe329fb181082d9815bfe3e8ed899eb4dc39d",
-  "assets/index-CIH6Xf-T.js": "c58d75a673e2c326d3663604ec5c47afb897cedd0b760038d61899c14504f3bd",
   "assets/jetbrains-mono-latin-400-normal-CHSsXxVr.woff2": "bec5cb12f6f0ef6b7c4c3629e16c110d5fd5b5a222ad4f7c2af968aa5b21e2e5",
   "assets/jetbrains-mono-latin-500-normal-CarSPyk1.woff2": "08a7462d19c39962b6150b98459eb10247a929b2e9feb917447da741a04205bc",
-  "assets/mujoco-7Kg_NZjh.js": "03a61c7032947585221b6ba7ee24ebbf347efd35b32972f365a5548260ce11f7",
   "assets/mujoco-Bb32uRju.wasm": "669b7978dacb5b958e9dcacf5fd4b89993538122179dec818dbee8afd436f44a",
   "assets/mujoco-C7YHFE1b.js": "3ef5f87b107c3b082cbf58d66b6341878e312e9e665a8d8223d5da7b90abd24a",
+  "assets/mujoco-CJxTajsv.js": "8dff00d41888edfbabacc581329637e74249450a1b130f5f0419ee421410bdc0",
   "assets/rolldown-runtime-Dl_DZoUm.js": "7a1c0346b11423c38dcbc809c9d58e8fe4ec9729b5485a68ba43b83bcbff0a89",
-  "index.html": "e9cc334bab1d95360e9289332413a5d86cefdb49ae34ac91435eb0f344a5bf4b"
+  "index.html": "72580ee8fcc27e55e322eda7f93d3bb2b3348fdaa650d1eae601c0e84bfc6069"
  }
 }
